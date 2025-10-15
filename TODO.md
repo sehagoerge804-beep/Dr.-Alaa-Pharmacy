@@ -1,0 +1,2 @@
+- [x] Update index.html CSS for mobile nav: remove flex-direction: column, reduce padding and font sizes to make nav smaller and horizontal.
+- [x] Test the changes by opening index.html in browser.
